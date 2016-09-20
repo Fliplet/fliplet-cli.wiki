@@ -1,6 +1,6 @@
 The `fliplet-core` package contains the following namespaces:
 
-- Env
+- [Environment](https://github.com/Fliplet/fliplet-cli/wiki/Fliplet-Core#environment)
 - User
 - Studio
 - API
