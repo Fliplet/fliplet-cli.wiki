@@ -16,3 +16,23 @@ var appId = Fliplet.Env.get('appId');
 ```
 Fliplet.Env.set('appId', 2);
 ```
+
+## User
+
+### Get the user auth token
+
+```
+var userAuthToken = Fliplet.User.getAuthToken();
+```
+
+### Set the user auth token
+
+```
+Fliplet.User.setAuthToken('eu--abcdef');
+```
+
+### Set the user details
+
+```
+Fliplet.User.setUserDetails({ auth_token: 'eu--abc', id: 2, email: 'foo@example.org' });
+```
