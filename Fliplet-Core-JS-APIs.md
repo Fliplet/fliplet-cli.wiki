@@ -256,3 +256,38 @@ Fliplet.Pages.get().then(function (appPages) {
 ```js
 var isOnline = Fliplet.Navigator.isOnline();
 ```
+
+## Navigate
+
+### Navigate the app to the previous page
+
+```js
+Fliplet.Navigate.back();
+```
+
+### Navigate the app to a URL
+
+```js
+Fliplet.Navigate.url('http://fliplet.com');
+```
+
+### Navigate the app to a specific screen, given its id
+
+```js
+Fliplet.Navigate.screen(1);
+```
+
+### Navigate using the options given by the link provider
+
+When using the `com.fliplet.link` provider to get the navigation details, the function below can be used to parse such details.
+
+```js
+// Data coming from the link provider
+var data = {
+  action: 'screen',
+  page: 1
+};
+
+Fliplet.Navigate.to(data);
+```
+
