@@ -31,9 +31,9 @@ Fliplet.DataSources.connect(1).then(function (connection) {
 });
 ```
 
-Once you get a connection, you can use the following methods to find, insert, update and delete data:
+Once you get a connection, you can use the following methods to find, insert, update and delete data.
 
-#### Select records from a data source
+### Select records from a data source
 
 ```js
 connection.find({
@@ -41,4 +41,44 @@ connection.find({
 }).then(function (records) {
 
 });
+```
+
+### Find a record by its ID
+
+```js
+connection.findById(1).then(function (record) {
+
+});
+```
+
+### Replace the contents of the data source with new records
+
+```js
+connection.replaceWith([
+  { id: 1, name: 'Alice' },
+  { id: 2, name: 'Bob', email: 'bob@example.org' },
+]).then(function onComplete() {
+
+});
+```
+
+### Insert a single record into the data source
+
+```js
+connection.insert({
+  id: 3,
+  name: 'Bill'
+});
+```
+
+### Import a file into the data sources
+
+```js
+connection.import(FormData).then(function onSuccess() {});
+```
+
+### Remove a record by its ID
+
+```js
+connection.removeById(1).then(function onRemove() {});
 ```
