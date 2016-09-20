@@ -46,7 +46,7 @@ Fliplet.User.setAuthToken('eu--abcdef');
 
 ### Set the user details
 
-```
+```javascript
 Fliplet.User.setUserDetails({
   auth_token: 'eu--abc',
   id: 2,
