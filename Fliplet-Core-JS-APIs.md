@@ -199,7 +199,9 @@ Fliplet.Widget.complete();
 ### Get the user organizations
 
 ```js
-Fliplet.Organizations.get();
+Fliplet.Organizations.get().then(function (organizations) {
+
+});
 ```
 
 ## App
