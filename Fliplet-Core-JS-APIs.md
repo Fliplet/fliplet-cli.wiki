@@ -12,7 +12,7 @@ The `fliplet-core` package contains the following namespaces:
 - [User](#user)
 - [Widget](#widget)
 
-If you're looking for other namespaces, make sure to check the [Media](Fliplet-Media-JS-APIs) dependencies.
+If you're looking for other namespaces, make sure to check the [Media](Fliplet-Media-JS-APIs) or [Data Sources](Fliplet-DataSources-JS-APIs) dependencies.
 
 ---
 
