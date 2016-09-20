@@ -172,6 +172,7 @@ Fliplet.Widget.onSaveRequest(function () {
     Fliplet.Widget.complete();
   });
 });
+```
 
 ### Save data
 
