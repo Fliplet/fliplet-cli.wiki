@@ -15,8 +15,8 @@ const options = {
     name: "John",
     type: "to"
   }],
-  html: "<p>Example HTML content</p>",
-  subject: "example subject"
+  html: "<p>Some HTML content</p>",
+  subject: "My subject"
 };
 
 Fliplet.Communicate.sendEmail(options);
