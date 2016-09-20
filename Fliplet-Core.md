@@ -73,5 +73,27 @@ Fliplet.API.request({
   method: 'PUT',
   data: { email: 'new@email.org' }
 }).then(function onSuccess(response) {
-
+  console.log(response);
 });
+
+## Widget
+
+### Emit an event to the parent widget or Fliplet Studio
+
+### Get the widget instance id
+
+### Get the widget instance data
+
+### Display a message in Fliplet Studio
+
+### Toggle the save button
+
+### Autosize
+
+### Open a provider
+
+### Attach an event on save request
+
+### Save data
+
+### Close the interface when done
