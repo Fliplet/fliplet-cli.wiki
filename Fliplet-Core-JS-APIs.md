@@ -3,13 +3,13 @@ The `fliplet-core` package contains the following namespaces:
 - [Environment](#environment)
 - [User](#user)
 - [Studio](#studio)
-- [API](#API)
-- [Widget](#Widget)
-- [Organizations](#Organizations)
-- [App](#App)
-- [Apps](#App)
-- [Pages](#Pages)
-- [Navigator](#Navigator)
+- [API](#api)
+- [Widget](#widget)
+- [Organizations](#organizations)
+- [App](#app)
+- [Apps](#apps)
+- [Pages](#pages)
+- [Navigator](#navigator)
 
 ---
 
@@ -219,4 +219,40 @@ var datum = Fliplet.App.Settings.get('foo');
 Fliplet.App.Settings.set({ foo: 'bar', hello: 'world').then(function () {
   // optional promise callback to be called when the APIs have saved the data
 });
+```
+
+### Deletes a list of settings from the app
+
+```js
+Fliplet.App.Settings.unset(['foo', 'hello']).then(function () {
+  // optional promise callback to be called when the APIs have deleted the data
+});
+```
+
+## Apps
+
+### Get the list of apps the user has got access to
+
+```js
+Fliplet.Apps.get().then(function (apps) {
+
+});
+```
+
+## Pages
+
+### Get the list of pages of the current app
+
+```js
+Fliplet.Pages.get().then(function (appPages) {
+
+});
+```
+
+## Navigator
+
+### Check whether the device is online
+
+```js
+var isOnline = Fliplet.Navigator.isOnline();
 ```
