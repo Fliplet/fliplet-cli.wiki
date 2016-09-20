@@ -22,3 +22,23 @@ Fliplet.DataSources.create({
 
 });
 ```
+
+### Connect to a data source, given its ID
+
+```js
+Fliplet.DataSources.connect(1).then(function (connection) {
+  // check below for usages of the connection
+});
+```
+
+Once you get a connection, you can use the following methods to find, insert, update and delete data:
+
+#### Select records from a data source
+
+```js
+connection.find({
+  where: { name: 'John' }
+}).then(function (records) {
+
+});
+```
