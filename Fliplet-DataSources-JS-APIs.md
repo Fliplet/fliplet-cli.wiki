@@ -1,6 +1,6 @@
 The `fliplet-datasources` package contains the following namespaces:
 
-- [DataSources](#data-sources)
+- [Data Sources](#data-sources)
 
 ---
 
