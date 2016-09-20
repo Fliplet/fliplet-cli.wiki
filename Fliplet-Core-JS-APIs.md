@@ -1,15 +1,16 @@
 The `fliplet-core` package contains the following namespaces:
 
-- [Environment](#environment)
-- [User](#user)
-- [Studio](#studio)
 - [API](#api)
-- [Widget](#widget)
-- [Organizations](#organizations)
 - [App](#app)
 - [Apps](#apps)
-- [Pages](#pages)
+- [Environment](#environment)
+- [Navigate](#navigate)
 - [Navigator](#navigator)
+- [Organizations](#organizations)
+- [Pages](#pages)
+- [Studio](#studio)
+- [User](#user)
+- [Widget](#widget)
 
 ---
 
