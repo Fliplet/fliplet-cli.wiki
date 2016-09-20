@@ -43,9 +43,16 @@ Files can be added using the standard HTML APIs for [FormData](https://developer
 
 ```js
 Fliplet.Media.Files.upload({
-  data: FormData
+  data: FormData,
+  folderId: 1 // optional folderId
 }).then(function (files) {
 
 });
 ```
 
+### Delete a file
+
+```js
+// Delete a file given its id
+Fliplet.Media.Files.delete(2).then(function onComplete() { });
+```
