@@ -135,9 +135,43 @@ As a rule of thumb, you are responsible of calling the above function every time
 
 ### Open a provider
 
+```js
+var myProvider = Fliplet.Widget.open('com.fliplet.link', {
 
+  // If provided, the iframe will be appended here,
+  // otherwise will be displayed as a full-size iframe overlay
+  selector: '#somewhere',
+
+  // You can send data to the provider, to be used similar to a widget instance data
+  data: { foo: 'bar' },
+
+  // You can also listen for events fired from the provider
+  onEvent: function (event, data) {
+    if (event === 'interface-validate') {
+      Fliplet.Widget.toggleSaveButton(data.isValid === true);
+    }
+  }
+});
+
+myProvider.then(function (data) {
+  // 
+});
+```
+
+You can also stop the provider from being closed once resolved, by passing the `closeOnSave: false` option. You can then close it manually by calling `myProvider.close()` at any time.
 
 ### Attach an event on save request
+
+Optionally attach an event handler to be called when the "save" button will be called in studio. Here's the typical usage of the function:
+
+```js
+Fliplet.Widget.onSaveRequest(function () {
+  // Save data when the save button is clicked
+  Fliplet.Widget.save({ foo: 1 }).then(function () {
+    // Closes this widget interface
+    Fliplet.Widget.complete();
+  });
+});
 
 ### Save data
 
