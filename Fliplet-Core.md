@@ -87,11 +87,15 @@ Fliplet.Widget.emit('foo', { bar: 1 });
 
 ### Get the widget instance id
 
+This method is usually meant to be called from a widget interface, to get the widget instance id if necessary.
+
 ```js
 var id = Fliplet.Widget.getDefaultId();
 ```
 
 ### Get a widget instance data
+
+This method is usually meant to be called from a widget interface, to get the saved data.
 
 ```js
 var data = Fliplet.Widget.getData();
