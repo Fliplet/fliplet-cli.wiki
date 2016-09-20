@@ -175,4 +175,13 @@ Fliplet.Widget.onSaveRequest(function () {
 
 ### Save data
 
+Used to save JSON-structured data to the current widget instance. The `save` function is usually meant to be triggered from `onSaveRequest` described above.
+
+```js
+Fliplet.Widget.save({ foo: 1 }).then(function () {
+  // Closes this widget interface
+  Fliplet.Widget.complete();
+});
+```
+
 ### Close the interface when done
