@@ -34,5 +34,9 @@ Fliplet.User.setAuthToken('eu--abcdef');
 ### Set the user details
 
 ```
-Fliplet.User.setUserDetails({ auth_token: 'eu--abc', id: 2, email: 'foo@example.org' });
+Fliplet.User.setUserDetails({
+  auth_token: 'eu--abc',
+  id: 2,
+  email: 'foo@example.org'
+});
 ```
