@@ -20,13 +20,13 @@ The `fliplet-core` package contains the following namespaces:
 These variables are usually available on components and providers: `development`, `preview`, `provider`, `platform`, `organizationId`, `appId`, `user`.
 
 
-```
+```js
 var appId = Fliplet.Env.get('appId');
 ```
 
 ### Set an environment variable
 
-```
+```js
 Fliplet.Env.set('appId', 2);
 ```
 
@@ -34,19 +34,19 @@ Fliplet.Env.set('appId', 2);
 
 ### Get the user auth token
 
-```
+```js
 var userAuthToken = Fliplet.User.getAuthToken();
 ```
 
 ### Set the user auth token
 
-```
+```js
 Fliplet.User.setAuthToken('eu--abcdef');
 ```
 
 ### Set the user details
 
-```javascript
+```js
 Fliplet.User.setUserDetails({
   auth_token: 'eu--abc',
   id: 2,
@@ -58,7 +58,7 @@ Fliplet.User.setUserDetails({
 
 ### Forward an event to Fliplet Studio
 
-```
+```js
 Fliplet.Studio.emit('foo', { bar: 1 });
 ```
 
