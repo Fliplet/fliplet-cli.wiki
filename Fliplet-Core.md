@@ -53,3 +53,11 @@ Fliplet.User.setUserDetails({
   email: 'foo@example.org'
 });
 ```
+
+## Studio
+
+### Forward an event to Fliplet Studio
+
+```
+Fliplet.Studio.emit('foo', { bar: 1 });
+```
