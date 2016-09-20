@@ -1,1 +1,3 @@
-Welcome to the fliplet-cli wiki!
+# Dependencies
+
+- [Fliplet Core](https://github.com/Fliplet/fliplet-cli/wiki/Fliplet-Core)
