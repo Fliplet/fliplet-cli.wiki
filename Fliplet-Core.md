@@ -1,5 +1,3 @@
-# Fliplet Core
-
 The `fliplet-core` package contains the following namespaces:
 
 - Env
