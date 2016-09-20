@@ -4,6 +4,9 @@
 
 ### Get an environment variable
 
+These variables are usually available on components and providers: `development`, `preview`, `provider`, `platform`, `organizationId`, `appId`, `user`.
+
+
 ```
 var appId = Fliplet.Env.get('appId');
 ```
