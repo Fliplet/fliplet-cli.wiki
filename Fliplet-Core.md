@@ -75,6 +75,7 @@ Fliplet.API.request({
 }).then(function onSuccess(response) {
   console.log(response);
 });
+```
 
 ## Widget
 
