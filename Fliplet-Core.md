@@ -1,10 +1,8 @@
 # Fliplet Core
 
-## Fliplet.Env
+## Environment
 
-### Fliplet.Env.get
-
-Gets an environment variable.
+### Get an environment variable
 
 ```
 var appId = Fliplet.Env.get('appId');
