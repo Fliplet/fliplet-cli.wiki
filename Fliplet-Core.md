@@ -1,7 +1,7 @@
 The `fliplet-core` package contains the following namespaces:
 
 - [Environment](https://github.com/Fliplet/fliplet-cli/wiki/Fliplet-Core#environment)
-- User
+- [User](#user)
 - Studio
 - API
 - Widget
