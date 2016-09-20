@@ -81,17 +81,57 @@ Fliplet.API.request({
 
 ### Emit an event to the parent widget or Fliplet Studio
 
+```js
+Fliplet.Widget.emit('foo', { bar: 1 });
+```
+
 ### Get the widget instance id
 
-### Get the widget instance data
+```js
+var id = Fliplet.Widget.getDefaultId();
+```
+
+### Get a widget instance data
+
+```js
+var data = Fliplet.Widget.getData();
+```
+
+You can also get the data of a specific widget instance in the current page by passing its ID:
+
+```js
+var data = Fliplet.Widget.getData(1);
+```
 
 ### Display a message in Fliplet Studio
 
+```js
+Fliplet.Widget.displayMessage({ text: 'Hello world' });
+```
+
 ### Toggle the save button
+
+```js
+// Enable the button
+Fliplet.Widget.toggleSaveButton(true);
+
+// Disable the button
+Fliplet.Widget.toggleSaveButton(false);
+```
 
 ### Autosize
 
+Tells the parent widget or studio the new height of this widget.
+
+```js
+Fliplet.Widget.autosize();
+```
+
+As a rule of thumb, you are responsible of calling the above function every time the height of your widget (or provider) is changing.
+
 ### Open a provider
+
+
 
 ### Attach an event on save request
 
