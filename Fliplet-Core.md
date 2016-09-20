@@ -1,5 +1,20 @@
 # Fliplet Core
 
+The `fliplet-core` package contains the following namespaces:
+
+- Env
+- User
+- Studio
+- API
+- Widget
+- Organizations
+- App
+- Apps
+- Pages
+- Navigator
+
+---
+
 ## Environment
 
 ### Get an environment variable
