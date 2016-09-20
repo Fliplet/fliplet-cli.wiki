@@ -5,11 +5,11 @@ The `fliplet-core` package contains the following namespaces:
 - [Studio](#studio)
 - [API](#API)
 - [Widget](#Widget)
-- Organizations
-- App
-- Apps
-- Pages
-- Navigator
+- [Organizations](#Organizations)
+- [App](#App)
+- [Apps](#App)
+- [Pages](#Pages)
+- [Navigator](#Navigator)
 
 ---
 
@@ -186,3 +186,37 @@ Fliplet.Widget.save({ foo: 1 }).then(function () {
 ```
 
 ### Close the interface when done
+
+```js
+Fliplet.Widget.complete();
+```
+
+## Organizations
+
+### Get the user organizations
+
+```js
+Fliplet.Organizations.get();
+```
+
+## App
+
+### Get the current app settings
+
+```js
+var settings = Fliplet.App.Settings.getAll();
+```
+
+### Get a single settings from the current app
+
+```js
+var datum = Fliplet.App.Settings.get('foo');
+```
+
+### Save or update some settings of the current app
+
+```js
+Fliplet.App.Settings.set({ foo: 'bar', hello: 'world').then(function () {
+  // optional promise callback to be called when the APIs have saved the data
+});
+```
