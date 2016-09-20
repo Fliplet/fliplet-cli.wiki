@@ -1,4 +1,4 @@
-# Dependencies available to components
+# Public JS APIs
 
 - [Fliplet Core](Fliplet-Core-JS-APIs)
 - Fliplet Communicate
