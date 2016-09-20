@@ -27,3 +27,25 @@ Fliplet.Media.Folders({ appid: 1 }).then(function (folders) {});
 // Create a folder belonging to the current app
 Fliplet.Media.Folders.create({ name: 'foo' }).then(function (folder) { });
 ```
+
+### Delete a folder
+
+```js
+// Delete a folder given its id
+Fliplet.Media.Folders.delete(1).then(function onComplete() { });
+```
+
+## Files
+
+### Upload one or more files
+
+Files can be added using the standard HTML APIs for [FormData](https://developer.mozilla.org/en/docs/Web/API/FormData).
+
+```js
+Fliplet.Media.Files.upload({
+  data: FormData
+}).then(function (files) {
+
+});
+```
+
