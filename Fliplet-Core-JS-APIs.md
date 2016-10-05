@@ -8,6 +8,7 @@ The `fliplet-core` package contains the following namespaces:
 - [Navigator](#navigator)
 - [Organizations](#organizations)
 - [Pages](#pages)
+- [Storage](#storage)
 - [Studio](#studio)
 - [User](#user)
 - [Widget](#widget)
@@ -260,6 +261,26 @@ Fliplet.Pages.get().then(function (appPages) {
 
 ```js
 var isOnline = Fliplet.Navigator.isOnline();
+```
+
+## Storage
+
+### Store data
+
+```js
+Fliplet.Storage.set('key', value).then(function () {});
+```
+
+### Read data
+
+```js
+Fliplet.Storage.get('key').then(function (value) {});
+```
+
+### Remove data
+
+```js
+Fliplet.Storage.remove('key', value).then(function () {});
 ```
 
 ## Navigate
