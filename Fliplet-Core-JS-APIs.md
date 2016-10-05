@@ -21,7 +21,7 @@ If you're looking for other namespaces, make sure to check the [Media](Fliplet-M
 
 ### Get an environment variable
 
-These variables are usually available on components and providers: `development`, `preview`, `provider`, `platform`, `organizationId`, `appId`, `user`.
+These variables are usually available on components and providers: `development`, `interact`, `preview`, `provider`, `platform`, `organizationId`, `appId`, `user`.
 
 
 ```js
