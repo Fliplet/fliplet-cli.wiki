@@ -160,6 +160,11 @@ var myProvider = Fliplet.Widget.open('com.fliplet.link', {
 myProvider.then(function (data) {
   // 
 });
+
+// You can also resolve an array of providers
+Fliplet.Widget.all([myProvider]).then(function () {
+
+});
 ```
 
 You can also stop the provider from being closed once resolved, by passing the `closeOnSave: false` option. You can then close it manually by calling `myProvider.close()` at any time.
