@@ -1,3 +1,7 @@
+# Best practises
+
+- [Best practises for developing widgets on Fliplet](https://github.com/Fliplet/fliplet-cli/blob/master/README.md#best-practises-and-advices)
+
 # Public JS APIs
 
 - [Fliplet Core](Fliplet-Core-JS-APIs) (`fliplet-core`)
