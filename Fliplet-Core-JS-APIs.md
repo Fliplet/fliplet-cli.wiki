@@ -1,5 +1,6 @@
 The `fliplet-core` package contains the following namespaces:
 
+- [Analytics](#analytics)
 - [API](#api)
 - [App](#app)
 - [Apps](#apps)
@@ -325,3 +326,8 @@ var data = {
 Fliplet.Navigate.to(data);
 ```
 
+---
+
+## Analytics
+
+TBD
