@@ -71,6 +71,14 @@ connection.insert({
 });
 ```
 
+### Update a record
+
+```js
+connection.update(3, {
+  name: 'Bill'
+});
+```
+
 ### Import a file into the data sources
 
 ```js
