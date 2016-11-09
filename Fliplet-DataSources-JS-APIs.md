@@ -71,6 +71,8 @@ connection.insert({
 });
 ```
 
+You can also pass a `FormData` object to upload files using a multipart request.
+
 ### Update a record
 
 ```js
