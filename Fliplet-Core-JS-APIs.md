@@ -294,6 +294,12 @@ Fliplet.Storage.remove('key', value).then(function () {});
 
 ## Navigate
 
+### Query parameters
+
+```js
+Fliplet.Navigate.query;
+```
+
 ### Navigate the app to the previous page
 
 ```js
