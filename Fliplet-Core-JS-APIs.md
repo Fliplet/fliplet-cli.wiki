@@ -306,10 +306,10 @@ Fliplet.Navigate.back();
 Fliplet.Navigate.url('http://fliplet.com');
 ```
 
-### Navigate the app to a specific screen, given its id
+### Navigate the app to a specific screen (with query variables), given its id
 
 ```js
-Fliplet.Navigate.screen(1);
+Fliplet.Navigate.screen(1, { query: '?param1=value1' });
 ```
 
 ### Navigate using the options given by the link provider
@@ -320,7 +320,8 @@ When using the `com.fliplet.link` provider to get the navigation details, the fu
 // Data coming from the link provider
 var data = {
   action: 'screen',
-  page: 1
+  page: 1,
+  query: '?param1=value1'
 };
 
 Fliplet.Navigate.to(data);
