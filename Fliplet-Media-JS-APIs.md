@@ -59,15 +59,22 @@ Fliplet.Media.Files.delete(2).then(function onComplete() { });
 
 ### Get images to offline cache
 Size options see [GM Resize docs](http://aheckmann.github.io/gm/docs.html#resize) 
+files attribute on the param is an array of objects containing `name` and any other data you find useful.
 ```js
 Fliplet.Media.Files.getCachedImages({
   folderId: 456,
-  files: ['John.jpg', 'Alice.jpg'],
+  files: [{ name: 'John.jpg' }, { name: 'Alice.jpg' }],
   size: '80x80>',
-  onProgress: function onProgress (fileName, data) {
+  onProgress: function onProgress (file, data) {
     /*
-    fileName = “John.jpg”
-    data = { url: “//local/path/to/file/for/john” }
+    file = { name: 'John.jpg' }
+    data = { 
+      id: 1,
+      name: 'John.jpg',
+      fileName: '1-80x80>-John.jpg',
+      path: 'url-to-your-file'
+      updatedAt: '2016-12-14T12:14:24.019Z'
+    }
     */
 
     // this is the best place to update the src of your img tags
@@ -76,14 +83,18 @@ Fliplet.Media.Files.getCachedImages({
   }
 }).then(function onFinish (images) {
   /*
-  images {
-    "John.jpg": {
-      url: "//local/path/to/file/for/john"
-    },
-    "Alice.jpg": {
-      url: "//local/path/to/file/for/alice"
+  images [
+    {
+      file: { name: 'John.jpg'},
+      data: { 
+        id: 1,
+        name: 'John.jpg',
+        fileName: '1-80x80>-John.jpg',
+        path: 'url-to-your-file'
+        updatedAt: '2016-12-14T12:14:24.019Z'
+      }
     }
-  }
+  ]
   */
 })
 
