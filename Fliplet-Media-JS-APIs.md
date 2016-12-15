@@ -58,7 +58,7 @@ Fliplet.Media.Files.delete(2).then(function onComplete() { });
 ```
 
 ### Get images to offline cache
-Size options see [GM Resize docs](http://aheckmann.github.io/gm/docs.html#resize) 
+Size options see [GM Resize docs](http://aheckmann.github.io/gm/docs.html#resize)   
 files attribute on the param is an array of objects containing `name` and any other data you find useful.
 ```js
 Fliplet.Media.Files.getCachedImages({
