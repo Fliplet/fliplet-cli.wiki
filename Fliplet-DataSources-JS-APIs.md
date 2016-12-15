@@ -71,13 +71,27 @@ connection.insert({
 });
 ```
 
-You can also pass a `FormData` object to upload files using a multipart request.
+You can also pass a `FormData` object to upload files using a multipart request. When uploading files, you can also specify the MediaFolder where files should be stored to:
+
+```js
+connection.insert(FormData, {
+  mediaFolderId: 123
+});
+```
 
 ### Update a record
 
 ```js
-connection.update(3, {
+connection.update(123, {
   name: 'Bill'
+});
+```
+
+You can also pass a `FormData` object to upload files using a multipart request. When uploading files, you can also specify the MediaFolder where files should be stored to:
+
+```js
+connection.update(123, FormData, {
+  mediaFolderId: 456
 });
 ```
 
