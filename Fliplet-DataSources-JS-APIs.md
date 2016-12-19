@@ -56,7 +56,7 @@ connection.findById(1).then(function (record) {
 ```js
 connection.replaceWith([
   { id: 1, name: 'Alice' },
-  { id: 2, name: 'Bob', email: 'bob@example.org' },
+  { id: 2, name: 'Bob', email: 'bob@example.org' }
 ]).then(function onComplete() {
 
 });
@@ -67,7 +67,7 @@ connection.replaceWith([
 ```js
 connection.append([
   { id: 3, name: 'Nick' },
-  { id: 4, name: 'Ian', email: 'ian@example.org' },
+  { id: 4, name: 'Ian', email: 'ian@example.org' }
 ]).then(function onComplete() {
 
 });
