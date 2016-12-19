@@ -62,6 +62,17 @@ connection.replaceWith([
 });
 ```
 
+### Insert an array of new records into a data source
+
+```js
+connection.append([
+  { id: 3, name: 'Nick' },
+  { id: 4, name: 'Ian', email: 'ian@example.org' },
+]).then(function onComplete() {
+
+});
+```
+
 ### Insert a single record into the data source
 
 ```js
