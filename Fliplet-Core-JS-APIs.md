@@ -112,6 +112,12 @@ You can also get the data of a specific widget instance in the current page by p
 var data = Fliplet.Widget.getData(1);
 ```
 
+### Get a widget instance unique identifier
+
+```js
+var uuid = Fliplet.Widget.getUUID();
+```
+
 ### Display a message in Fliplet Studio
 
 ```js
