@@ -114,8 +114,10 @@ var data = Fliplet.Widget.getData(1);
 
 ### Get a widget instance unique identifier
 
+The widget instance ID might change overtime when an app is published. If you need to use an ID which won't change, you can use the `getUUID(<widgetInstanceId>)`.
+
 ```js
-var uuid = Fliplet.Widget.getUUID();
+var uuid = Fliplet.Widget.getUUID(1);
 ```
 
 ### Display a message in Fliplet Studio
