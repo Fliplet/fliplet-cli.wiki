@@ -249,17 +249,11 @@ Fliplet.App.Settings.unset(['foo', 'hello']).then(function () {
 });
 ```
 
-### Get the app orientation setting
+### Lock the device orientation
 
 ```js
-var orientation = Fliplet.App.Orientation.get();
-```
-
-### Set the device orientation with a new setting
-
-```js
-// If called with no parameters, the app orientation will be used
-Fliplet.App.Orientation.set(newOrientation)
+// If called with no parameters, the app orientation from the settings will be used
+Fliplet.App.Orientation.lock(newOrientation)
 ```
 
 ### Unlock the device orientation
