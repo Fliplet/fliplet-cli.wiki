@@ -112,6 +112,16 @@ You can also get the data of a specific widget instance in the current page by p
 var data = Fliplet.Widget.getData(1);
 ```
 
+### Get the URL to an asset from the relative path of a widget
+
+```js
+// the first parameter is the widget id as usual
+var url = Fliplet.Widget.getAsset(123, 'img/icon.png');
+
+// on the interface, you can skip the id (same as getData and getUUID)
+var url = Fliplet.Widget.getAsset('img/icon.png');
+```
+
 ### Get a widget instance unique identifier
 
 The widget instance ID might change overtime when an app is published. If you need to use an ID which won't change, you can use the `getUUID(<widgetInstanceId>)`.
