@@ -300,6 +300,22 @@ Fliplet.Pages.get().then(function (appPages) {
 var isOnline = Fliplet.Navigator.isOnline();
 ```
 
+### Wait for the device to be ready before running some code
+
+```js
+Fliplet.Navigator.onReady().then(function () {
+  // your code
+});
+```
+
+### Wait for the cordova plugins to be ready before running some code
+
+```js
+Fliplet.Navigator.onPluginsReady().then(function () {
+  // your code
+});
+```
+
 ## Storage
 
 ### Store data
