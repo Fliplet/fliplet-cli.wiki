@@ -272,6 +272,13 @@ Fliplet.App.Orientation.lock(newOrientation)
 Fliplet.App.Orientation.unlock()
 ```
 
+### Storage
+It's a wrapper for the [namespaced storage](###Namespaced) with the app id
+
+```js
+Fliplet.App.Storage()
+```
+
 ## Apps
 
 ### Get the list of apps the user has got access to
@@ -337,6 +344,42 @@ You can optionally provide a default value in case the key has not been assigned
 
 ```js
 Fliplet.Storage.remove('key', value).then(function () {});
+```
+
+### Namespaced
+Gives you the hability to namespace your data
+
+```js
+var myNamespaceStorage = Fliplet.Storage.Namespace('foo');
+```
+
+#### Set
+```js
+myNamespaceStorage.set('bar', 'my data')
+```
+
+#### Get
+Get a key
+```js
+myNamespaceStorage.get('bar').then(function(value) {})
+```
+
+#### Get all
+Get all keys
+```js
+myNamespaceStorage.getAll().then(function(data) {})
+```
+
+#### Remove
+Remove a key from the namespaced storage
+```js
+myNamespaceStorage.remove('bar')
+```
+
+#### Clear
+Clear all namespaced storage
+```js
+myNamespaceStorage.clear()
 ```
 
 ## Navigate
