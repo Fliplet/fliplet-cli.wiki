@@ -273,7 +273,7 @@ Fliplet.App.Orientation.unlock()
 ```
 
 ### Storage
-It's a wrapper for the [namespaced storage](###Namespaced) with the app id
+It's a wrapper for the [namespaced storage](#namespaced) with the app id
 
 ```js
 Fliplet.App.Storage()
