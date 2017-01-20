@@ -48,5 +48,5 @@ const options = {
   }  
 };
 ```
-Let us know if you want to use any other provider.
+Let us know if you want to use another SMS provider.
 We'll check if we can integrate it on our system.
