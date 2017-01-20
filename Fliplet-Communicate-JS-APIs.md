@@ -33,7 +33,7 @@ const options = {
   }
 };
 
-Fliplet.Communicate.sendEmail(options);
+Fliplet.Communicate.sendSMS(options);
 ```
 
 #### Twilio
@@ -50,7 +50,7 @@ const options = {
   }  
 };
 
-Fliplet.Communicate.sendEmail(options);
+Fliplet.Communicate.sendSMS(options);
 ```
 
 Let us know if you want to use another SMS provider.
