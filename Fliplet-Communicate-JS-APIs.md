@@ -47,7 +47,6 @@ const options = {
     twilio_auth_token: 'AUTH_TOKEN';                  // Your Auth Token from www.twilio.com/console
   }  
 };
-
+```
 Let us know if you want to use any other provider.
 We'll check if we can integrate it on our system.
-```
