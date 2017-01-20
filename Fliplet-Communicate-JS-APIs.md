@@ -19,7 +19,6 @@ const options = {
   subject: "My subject"
 };
 
-Fliplet.Communicate.sendEmail(options);
 ```
 
 ### Send a SMS
@@ -33,6 +32,8 @@ const options = {
     body: "Hey!"
   }
 };
+
+Fliplet.Communicate.sendEmail(options);
 ```
 
 #### Twilio
@@ -48,6 +49,9 @@ const options = {
     twilio_auth_token: 'AUTH_TOKEN';                  // Your Auth Token from www.twilio.com/console
   }  
 };
+
+Fliplet.Communicate.sendEmail(options);
 ```
+
 Let us know if you want to use another SMS provider.
 We'll check if we can integrate it on our system.
