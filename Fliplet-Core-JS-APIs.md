@@ -433,7 +433,7 @@ Fliplet.Navigate.to(data);
 TBD
 
 ## guid
-Generates a global unique identifier with a format like: "2682df5f-2679-7de5-c04c-d212f4314897"
+Generates a global unique identifier with a format like: `"2682df5f-2679-7de5-c04c-d212f4314897"`
 ```js
 var guid = Fliplet.guid()
 ```
