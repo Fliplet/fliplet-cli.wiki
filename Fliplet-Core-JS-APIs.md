@@ -443,14 +443,14 @@ Fliplet.Navigate.popup(options);
 var options = {
   title: 'Foo',
   message: 'Bar',
-  labels: ['Agree','No'] // Native only
+  labels: ['Agree','No'] // Native only (defaults to [OK,Cancel])
 };
 Fliplet.Navigate.confirm(options)
   .then(function(result) {
-    if (result) {
-      return console.log('Confirmed!');
+    if (!result) {
+      return console.log('Not confirmed!');
     }
-    console.log('Not confirmed!');
+    console.log('Confirmed!');
   });
 ```
 
