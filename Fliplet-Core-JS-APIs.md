@@ -426,6 +426,34 @@ var data = {
 Fliplet.Navigate.to(data);
 ```
 
+
+### Open a popup
+
+```js
+var options = {
+  title: 'Foo',
+  message: 'Bar',
+};
+Fliplet.Navigate.popup(options);
+```
+
+### Open a confirm dialog
+
+```js
+var options = {
+  title: 'Foo',
+  message: 'Bar',
+  labels: ['Agree','No'] // Native only
+};
+Fliplet.Navigate.confirm(options)
+  .then(function(result) {
+    if (result) {
+      return console.log('Confirmed!');
+    }
+    console.log('Not confirmed!');
+  });
+```
+
 ---
 
 ## Analytics
