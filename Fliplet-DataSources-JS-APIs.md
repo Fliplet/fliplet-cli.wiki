@@ -26,7 +26,12 @@ Fliplet.DataSources.create({
 ### Connect to a data source, given its ID
 
 ```js
-Fliplet.DataSources.connect(1).then(function (connection) {
+// All options are optional
+var options = {
+  offline: true/false // By default on native platform it connects to offline DB. Set this option to false to connect to live DB
+  
+}
+Fliplet.DataSources.connect(1, options).then(function (connection) {
   // check below for usages of the connection
 });
 ```
@@ -39,6 +44,21 @@ Once you get a connection, you can use the following methods to find, insert, up
 connection.find({
   where: { name: 'John' }
 }).then(function (records) {
+
+});
+```
+
+### Query a data source
+
+```js
+// All options are optional
+var options = {
+  type: "select" // select(default)/update/delete
+  where: { name: 'John' },
+  attributes: ["name", "country"],
+  dataSourceEntryId: 123
+};
+connection.query(options).then(function (records) {
 
 });
 ```
