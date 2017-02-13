@@ -28,7 +28,7 @@ Fliplet.DataSources.create({
 ```js
 // All options are optional
 var options = {
-  offline: true/false // By default on native platform it connects to offline DB. Set this option to false to connect to live DB
+  offline: true/false // By default on native platform it connects to offline DB. Set this option to false to connect to api's
   
 }
 Fliplet.DataSources.connect(1, options).then(function (connection) {
