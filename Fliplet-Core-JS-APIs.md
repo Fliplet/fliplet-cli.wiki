@@ -15,7 +15,7 @@ The `fliplet-core` package contains the following namespaces:
 - [Widget](#widget)
 
 The `fliplet-core` package contains the following methods:
-- [guid](#guid)
+- [Guid](#Guid)
 
 If you're looking for other namespaces, make sure to check the [Media](Fliplet-Media-JS-APIs) or [Data Sources](Fliplet-DataSources-JS-APIs) dependencies.
 
@@ -460,7 +460,7 @@ Fliplet.Navigate.confirm(options)
 
 TBD
 
-## guid
+## Guid
 Generates a global unique identifier with a format like: `"2682df5f-2679-7de5-c04c-d212f4314897"`
 ```js
 var guid = Fliplet.guid()
